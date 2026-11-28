@@ -24,14 +24,7 @@ I'm a developer interested in building practical, user-focused applications acro
 - Visual Studio, VS Code
 - Android Studio
 
-### Featured Projects
-
-- **SunBeam HMS** – Hotel Management System built with React, FastAPI, and MySQL.
-- **Customer Complaints & Feedback System** – Full-stack complaint management application using Node.js, Express, and SQLite.
-- **Elite Sports Arena** – Sports facility booking system built with PHP and MySQL.
-
 ### Currently
-
 - Expanding my experience in full-stack development.
 - Exploring new technologies and building applications across different platforms.
 
